@@ -1,0 +1,123 @@
+# Privacy Policy / Adatvédelmi tájékoztató
+
+**Stop Scroll Addiction · Depersil**  
+**Effective date / Hatálybalépés:** [PUBLICATION DATE / KÖZZÉTÉTEL DÁTUMA]  
+**Applicable version / Érintett verzió:** 1.0.0-beta.4  
+
+[English](#english) · [Magyar](#magyar)
+
+## English
+
+### 1. Who is responsible for data processing?
+
+Stop Scroll Addiction is an independent Android application developed by **Depersil**.
+
+- Data controller: **[FULL LEGAL NAME OF THE DEVELOPER]**, operating under the name Depersil, Hungary.
+- Contact for privacy questions and requests: [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com).
+
+### 2. Accessibility access and on-device processing
+
+The app aims to limit endless short-video scrolling in TikTok, Instagram, Facebook and YouTube. It uses Android's AccessibilityService, which you enable voluntarily in Android settings. The Android service can receive interface events from other apps, including package identifiers; the app filters these events and inspects interface content for enabled, supported apps.
+
+To recognise short-video screens and scrolling, it may examine visible interface elements, including text and content descriptions, resource identifiers, element types, dimensions, selection states, and scrolling events. Such interface data may contain personal information displayed by a supported app. It is examined in memory to recognise the interface; raw interface text is not retained in the app's diagnostic logs. The service may perform reverse scrolling actions or gestures. It does not record screenshots, audio or video.
+
+Processing is performed on the device. The app does not intentionally collect passwords or the contents of conversations for storage or transmission. It aims to leave regular feeds, chats and comments usable, although recognition is experimental. It does not make decisions about users with legal or similarly significant effects.
+
+The purpose of this access is to deliver the scroll-control function you enable. Where the GDPR applies to this processing, the proposed legal basis is consent (Article 6(1)(a)). You may withdraw it at any time by disabling the accessibility service in Android settings, without affecting the lawfulness of processing before withdrawal. The app's blocking function cannot work without this access. Individual supported apps can also be disabled in the app.
+
+### 3. Local settings and diagnostic logs
+
+The app stores your selected apps, language and diagnostic preference locally in Android app-private storage. Settings are retained until changed or removed by clearing app data or uninstalling the app.
+
+Optional diagnostic logs help identify technical issues. The log retains up to 200 non-empty entries, including times, supported app names, technical recognition flags, scroll direction or distance, interface element categories or dimensions, action results and technical exception class names. Raw interface text is not stored in these logs. New entries replace older entries once the limit is reached.
+
+Diagnostic logging can be turned off in the app. Existing logs remain until cleared or overwritten. You can delete them in Diagnostics, or remove local settings and logs by clearing app data or uninstalling the app. The app's manifest disables Android app backup. If you copy a log to the clipboard, that copy is managed separately by Android and may be shared by you.
+
+Optional diagnostic processing is based on your choice to enable it (consent, where applicable). Disabling it stops new log entries; you can also clear the existing log.
+
+### 4. Internet access, advertising and data sharing
+
+This version of Stop Scroll Addiction does not request the Android internet permission, require an account, include advertising or analytics SDKs, or automatically send accessibility data, settings or logs to the developer. The app has no developer-operated data collection server. The developer does not sell personal data or use it for targeted advertising.
+
+If you visit the GitHub project page, download an APK through GitHub or send an email using your own email service, those separate services may process data under their own privacy policies. See [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) and [Google's privacy policy](https://policies.google.com/privacy).
+
+### 5. Voluntary feedback and support emails
+
+If you contact the developer, your email address, sender name if supplied, message and any attachments or diagnostic information you choose to send are received by the developer. Providing this information is voluntary; without sufficient information, a support request may not be resolvable. Please review diagnostic logs before sending and avoid including passwords, private messages, sensitive information or other people's personal data.
+
+The data is used to respond to questions, investigate bugs and improve the app. The legal basis is the developer's legitimate interest in providing support and maintaining the app (GDPR Article 6(1)(f)). You may object to such processing.
+
+Support emails are handled through Gmail (Google). Google provides email delivery and storage; data may also be processed by the sender's email provider. International processing may occur through these services. The controller must verify the applicable transfer arrangements and safeguards before publication: **[CONFIRM GMAIL PROVIDER, TRANSFER MECHANISM AND HOW TO OBTAIN A COPY OF THE SAFEGUARDS]**.
+
+Support messages and attachments are intended to be deleted within **90 days after the issue is resolved**, unless a longer period is necessary for a legal obligation or the establishment, exercise or defence of legal claims. This proposed retention period must be confirmed by the developer and followed in practice, including deletion from the mailbox and trash, subject to provider-managed retention. The developer will limit access to the support mailbox and will not publicly share submitted personal data without a valid legal basis.
+
+### 6. Your rights and choices
+
+Where the GDPR applies, you may request access to, correction or deletion of your personal data, restriction of processing, and data portability where applicable. You may object to processing based on legitimate interests and withdraw consent at any time where processing is based on consent. Contact the developer at [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com). The developer normally responds within one month, subject to the GDPR's applicable extensions.
+
+The developer cannot remotely retrieve or delete logs or settings that remain only on your phone. You can manage these yourself as explained above.
+
+You may lodge a complaint with your local data protection authority. In Hungary, this is the National Authority for Data Protection and Freedom of Information (NAIH), [naih.hu](https://naih.hu/). You also have the right to seek a judicial remedy.
+
+### 7. Changes and contact
+
+This notice applies to the app version stated above. If data handling changes in a future release, the notice will be updated before the changed processing begins, and additional consent will be sought where required. For privacy questions, contact [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com).
+
+---
+
+## Magyar
+
+### 1. Ki az adatkezelő?
+
+A Stop Scroll Addiction a **Depersil** által fejlesztett, független Android-alkalmazás.
+
+- Adatkezelő: **[A FEJLESZTŐ TELJES HIVATALOS NEVE]**, Depersil néven, Magyarország.
+- Adatvédelmi kérdések és kérelmek: [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com).
+
+### 2. Akadálymentesítési hozzáférés és helyi adatkezelés
+
+Az alkalmazás célja a TikTok, az Instagram, a Facebook és a YouTube végtelen rövidvideó-görgetésének korlátozása. Ehhez az Android akadálymentesítési szolgáltatását (AccessibilityService) használja, amelyet önként engedélyezhetsz az Android beállításaiban. Az Android-szolgáltatás más alkalmazások felületi eseményeit is megkaphatja, beleértve a csomagazonosítókat; az alkalmazás ezeket szűri, és az engedélyezett, támogatott alkalmazások felületi tartalmát vizsgálja.
+
+A rövidvideós felületek és a görgetés felismeréséhez vizsgálhatja a látható felületi elemeket, köztük a szövegeket, tartalomleírásokat, erőforrás-azonosítókat, elemtípusokat, méreteket, kijelölési állapotokat és görgetési eseményeket. Ezek között a támogatott alkalmazásban megjelenő személyes információk is lehetnek. Az alkalmazás ezeket a memóriában vizsgálja a felület felismeréséhez; a nyers felületi szöveget nem menti a diagnosztikai naplóba. Visszagörgetési parancsokat vagy gesztusokat hajthat végre. Nem készít képernyőképet, hang- vagy videófelvételt.
+
+A feldolgozás a készüléken történik. Az alkalmazás nem gyűjt célzottan jelszavakat vagy beszélgetések tartalmát tárolás vagy továbbítás céljából. Törekszik a normál hírfolyamok, chatek és kommentek használhatóságának megőrzésére, de a felismerés kísérleti. Nem hoz a felhasználóra nézve joghatással vagy hasonlóan jelentős hatással járó döntést.
+
+A hozzáférés célja az általad engedélyezett görgetéskorlátozó funkció biztosítása. Amennyiben a GDPR alkalmazandó erre az adatkezelésre, a javasolt jogalap a hozzájárulás (6. cikk (1) bekezdés a) pont). A hozzájárulást bármikor visszavonhatod az akadálymentesítési szolgáltatás kikapcsolásával az Android beállításaiban; ez nem érinti a korábbi adatkezelés jogszerűségét. E hozzáférés nélkül a blokkolási funkció nem működik. A támogatott alkalmazásokat egyenként is kikapcsolhatod.
+
+### 3. Helyi beállítások és diagnosztikai naplók
+
+Az alkalmazás a kiválasztott alkalmazásokat, a nyelvet és a diagnosztikai beállítást az Android alkalmazásprivát tárhelyén tárolja. A beállítások módosításukig, az alkalmazásadatok törléséig vagy az eltávolításig maradnak meg.
+
+Az opcionális diagnosztikai napló a technikai hibák felismerését segíti. Legfeljebb 200 nem üres bejegyzést tartalmazhat: időpontot, támogatott alkalmazások nevét, technikai felismerési jelzőket, görgetési irányt vagy távolságot, felületi elemkategóriákat vagy méreteket, műveleti eredményeket és technikai kivételosztályok neveit. A nyers felületi szöveget nem tárolja. A korlát elérése után az új bejegyzések a legrégebbiek helyére kerülnek.
+
+A diagnosztikai naplózás kikapcsolható. A meglévő napló a törléséig vagy felülírásáig megmarad. A Diagnosztika menüben törölheted; az alkalmazásadatok törlésével vagy az alkalmazás eltávolításával a helyi beállítások és naplók is eltávolíthatók. Az alkalmazás manifestje letiltja az Android alkalmazásmentést. Ha a naplót a vágólapra másolod, a másolatot az Android külön kezeli, és azt magad is megoszthatod.
+
+Az opcionális diagnosztikai adatkezelés a bekapcsolásodra épül (ahol alkalmazandó, hozzájárulás). Kikapcsolásával megszűnik az új bejegyzések rögzítése; a korábbi naplót külön törölheted.
+
+### 4. Internetelérés, reklámok és adattovábbítás
+
+A Stop Scroll Addiction ezen verziója nem kér Android internetengedélyt, nem igényel regisztrációt, nem tartalmaz reklám- vagy analitikai SDK-t, és nem továbbítja automatikusan az akadálymentesítési adatokat, beállításokat vagy naplókat a fejlesztőnek. Az alkalmazáshoz nem tartozik fejlesztő által üzemeltetett adatgyűjtő szerver. A fejlesztő nem értékesít személyes adatokat, és nem használja azokat célzott reklámozásra.
+
+A GitHub-projektoldal meglátogatásakor, az APK GitHubról történő letöltésekor vagy a saját levelezőszolgáltatásodon keresztül küldött e-mail esetén ezek a különálló szolgáltatások saját tájékoztatóik szerint kezelhetnek adatokat. Lásd a [GitHub adatvédelmi tájékoztatóját](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement) és a [Google adatvédelmi tájékoztatóját](https://policies.google.com/privacy).
+
+### 5. Önkéntes visszajelzések és hibabejelentések
+
+Ha kapcsolatba lépsz a fejlesztővel, megkapja az e-mail-címedet, a megadott feladónevet, az üzenetet és az önként elküldött mellékleteket vagy diagnosztikai információkat. Az adatok megadása önkéntes; elegendő információ hiányában előfordulhat, hogy a hibajelentés nem oldható meg. Küldés előtt ellenőrizd a naplót, és ne küldj jelszavakat, magánüzeneteket, érzékeny információkat vagy más személyek adatait.
+
+Az adatkezelés célja a kérdések megválaszolása, a hibák kivizsgálása és az alkalmazás fejlesztése. Jogalapja a fejlesztő ügyféltámogatáshoz és alkalmazáskarbantartáshoz fűződő jogos érdeke (GDPR 6. cikk (1) bekezdés f) pont). Az ilyen adatkezelés ellen tiltakozhatsz.
+
+A támogatási e-mailek kezelése a Gmail (Google) szolgáltatáson keresztül történik. A Google a levelek kézbesítését és tárolását biztosítja; a feladó levelezőszolgáltatója szintén kezelhet adatokat. A szolgáltatások során nemzetközi adattovábbításra is sor kerülhet. Az adatkezelőnek publikálás előtt ellenőriznie kell az alkalmazandó továbbítási feltételeket és garanciákat: **[A GMAIL SZOLGÁLTATÓJA, AZ ADATTOVÁBBÍTÁSI JOGCÍM ÉS A GARANCIÁK MEGISMERÉSÉNEK MÓDJA]**.
+
+A támogatási leveleket és mellékleteket a probléma lezárása után **90 napon belül** tervezzük törölni, kivéve, ha jogi kötelezettség vagy jogi igény előterjesztése, érvényesítése vagy védelme miatt hosszabb tárolás szükséges. Ezt a javasolt megőrzési időt a fejlesztőnek jóvá kell hagynia, és a gyakorlatban be kell tartania, a postafiókból és a kukából történő törlést is figyelembe véve, a szolgáltató saját megőrzési szabályainak fenntartásával. A fejlesztő korlátozza a postafiókhoz való hozzáférést, és érvényes jogalap nélkül nem teszi nyilvánossá a beküldött személyes adatokat.
+
+### 6. Az érintettek jogai
+
+A GDPR alkalmazása esetén kérheted a személyes adataidhoz való hozzáférést, azok helyesbítését, törlését, kezelésük korlátozását, valamint – ha alkalmazandó – az adathordozhatóságot. Tiltakozhatsz a jogos érdeken alapuló adatkezelés ellen, és a hozzájáruláson alapuló adatkezeléshez adott hozzájárulásodat bármikor visszavonhatod. Kérelmedet a [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com) címen nyújthatod be. A fejlesztő főszabály szerint egy hónapon belül válaszol, a GDPR szerinti esetleges hosszabbítás figyelembevételével.
+
+A fejlesztő nem tud távolról hozzáférni a kizárólag telefonodon tárolt naplókhoz és beállításokhoz, és nem tudja azokat távolról törölni. Ezeket a fent ismertetett módokon magad kezelheted.
+
+Panaszt tehetsz az illetékes adatvédelmi hatóságnál. Magyarországon ez a Nemzeti Adatvédelmi és Információszabadság Hatóság (NAIH), [naih.hu](https://naih.hu/). Bírósági jogorvoslatra is jogosult vagy.
+
+### 7. Módosítások és kapcsolat
+
+A tájékoztató a fent megjelölt alkalmazásverzióra vonatkozik. Ha egy későbbi kiadás adatkezelése megváltozik, a tájékoztatót a változás előtt frissítjük, és szükség esetén új hozzájárulást kérünk. Adatvédelmi kérdésekkel a [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com) címre írhatsz.
