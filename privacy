@@ -1,4 +1,7 @@
+ 
 # Privacy Policy / Adatvédelmi tájékoztató
+
+> Publication checklist (remove before public release): insert the actual effective date and confirm the legal bases and email service arrangements. / Közzététel előtti ellenőrzés (nyilvános közzététel előtt törlendő): add meg a tényleges hatálybalépési dátumot, és ellenőrizd a jogalapokat és a levelezési feltételeket.
 
 **Stop Scroll Addiction · Depersil**  
 **Effective date / Hatálybalépés:** [PUBLICATION DATE / KÖZZÉTÉTEL DÁTUMA]  
@@ -12,7 +15,7 @@
 
 Stop Scroll Addiction is an independent Android application developed by **Depersil**.
 
-- Data controller: **[FULL LEGAL NAME OF THE DEVELOPER]**, operating under the name Depersil, Hungary.
+- Data controller: **Móré Balázs Levente**, operating under the name Depersil, Hungary.
 - Contact for privacy questions and requests: [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com).
 
 ### 2. Accessibility access and on-device processing
@@ -23,7 +26,7 @@ To recognise short-video screens and scrolling, it may examine visible interface
 
 Processing is performed on the device. The app does not intentionally collect passwords or the contents of conversations for storage or transmission. It aims to leave regular feeds, chats and comments usable, although recognition is experimental. It does not make decisions about users with legal or similarly significant effects.
 
-The purpose of this access is to deliver the scroll-control function you enable. Where the GDPR applies to this processing, the proposed legal basis is consent (Article 6(1)(a)). You may withdraw it at any time by disabling the accessibility service in Android settings, without affecting the lawfulness of processing before withdrawal. The app's blocking function cannot work without this access. Individual supported apps can also be disabled in the app.
+The purpose of this access is to deliver the scroll-control function you enable. Where the GDPR applies to this processing, the legal basis is consent (Article 6(1)(a)). You may withdraw it at any time by disabling the accessibility service in Android settings, without affecting the lawfulness of processing before withdrawal. The app's blocking function cannot work without this access. Individual supported apps can also be disabled in the app.
 
 ### 3. Local settings and diagnostic logs
 
@@ -47,9 +50,9 @@ If you contact the developer, your email address, sender name if supplied, messa
 
 The data is used to respond to questions, investigate bugs and improve the app. The legal basis is the developer's legitimate interest in providing support and maintaining the app (GDPR Article 6(1)(f)). You may object to such processing.
 
-Support emails are handled through Gmail (Google). Google provides email delivery and storage; data may also be processed by the sender's email provider. International processing may occur through these services. The controller must verify the applicable transfer arrangements and safeguards before publication: **[CONFIRM GMAIL PROVIDER, TRANSFER MECHANISM AND HOW TO OBTAIN A COPY OF THE SAFEGUARDS]**.
+Support emails are handled through Gmail (Google). Google provides email delivery and storage; data may also be processed by the sender's email provider. International processing may occur through these services. For consumer Gmail accounts in the EEA, Google Ireland Limited is the service provider. Google acts under its own privacy terms, not as the developer’s contracted data processor for consumer Gmail. Google describes its international transfer mechanisms, including the EU–US Data Privacy Framework where applicable, and other safeguards in its [data transfer frameworks notice](https://policies.google.com/privacy/frameworks). Further information about Google’s processing and privacy rights is available in its [privacy policy](https://policies.google.com/privacy).
 
-Support messages and attachments are intended to be deleted within **90 days after the issue is resolved**, unless a longer period is necessary for a legal obligation or the establishment, exercise or defence of legal claims. This proposed retention period must be confirmed by the developer and followed in practice, including deletion from the mailbox and trash, subject to provider-managed retention. The developer will limit access to the support mailbox and will not publicly share submitted personal data without a valid legal basis.
+Support messages and attachments are deleted within **90 days after the issue is resolved**, unless a longer period is necessary for a legal obligation or the establishment, exercise or defence of legal claims. Deletion includes the mailbox and trash, subject to provider-managed retention. The developer will limit access to the support mailbox and will not publicly share submitted personal data without a valid legal basis.
 
 ### 6. Your rights and choices
 
@@ -71,7 +74,7 @@ This notice applies to the app version stated above. If data handling changes in
 
 A Stop Scroll Addiction a **Depersil** által fejlesztett, független Android-alkalmazás.
 
-- Adatkezelő: **[A FEJLESZTŐ TELJES HIVATALOS NEVE]**, Depersil néven, Magyarország.
+- Adatkezelő: **Móré Balázs Levente**, Depersil néven, Magyarország.
 - Adatvédelmi kérdések és kérelmek: [depersil.dev@gmail.com](mailto:depersil.dev@gmail.com).
 
 ### 2. Akadálymentesítési hozzáférés és helyi adatkezelés
@@ -82,7 +85,7 @@ A rövidvideós felületek és a görgetés felismeréséhez vizsgálhatja a lá
 
 A feldolgozás a készüléken történik. Az alkalmazás nem gyűjt célzottan jelszavakat vagy beszélgetések tartalmát tárolás vagy továbbítás céljából. Törekszik a normál hírfolyamok, chatek és kommentek használhatóságának megőrzésére, de a felismerés kísérleti. Nem hoz a felhasználóra nézve joghatással vagy hasonlóan jelentős hatással járó döntést.
 
-A hozzáférés célja az általad engedélyezett görgetéskorlátozó funkció biztosítása. Amennyiben a GDPR alkalmazandó erre az adatkezelésre, a javasolt jogalap a hozzájárulás (6. cikk (1) bekezdés a) pont). A hozzájárulást bármikor visszavonhatod az akadálymentesítési szolgáltatás kikapcsolásával az Android beállításaiban; ez nem érinti a korábbi adatkezelés jogszerűségét. E hozzáférés nélkül a blokkolási funkció nem működik. A támogatott alkalmazásokat egyenként is kikapcsolhatod.
+A hozzáférés célja az általad engedélyezett görgetéskorlátozó funkció biztosítása. Amennyiben a GDPR alkalmazandó erre az adatkezelésre, a jogalap a hozzájárulás (6. cikk (1) bekezdés a) pont). A hozzájárulást bármikor visszavonhatod az akadálymentesítési szolgáltatás kikapcsolásával az Android beállításaiban; ez nem érinti a korábbi adatkezelés jogszerűségét. E hozzáférés nélkül a blokkolási funkció nem működik. A támogatott alkalmazásokat egyenként is kikapcsolhatod.
 
 ### 3. Helyi beállítások és diagnosztikai naplók
 
@@ -106,9 +109,9 @@ Ha kapcsolatba lépsz a fejlesztővel, megkapja az e-mail-címedet, a megadott f
 
 Az adatkezelés célja a kérdések megválaszolása, a hibák kivizsgálása és az alkalmazás fejlesztése. Jogalapja a fejlesztő ügyféltámogatáshoz és alkalmazáskarbantartáshoz fűződő jogos érdeke (GDPR 6. cikk (1) bekezdés f) pont). Az ilyen adatkezelés ellen tiltakozhatsz.
 
-A támogatási e-mailek kezelése a Gmail (Google) szolgáltatáson keresztül történik. A Google a levelek kézbesítését és tárolását biztosítja; a feladó levelezőszolgáltatója szintén kezelhet adatokat. A szolgáltatások során nemzetközi adattovábbításra is sor kerülhet. Az adatkezelőnek publikálás előtt ellenőriznie kell az alkalmazandó továbbítási feltételeket és garanciákat: **[A GMAIL SZOLGÁLTATÓJA, AZ ADATTOVÁBBÍTÁSI JOGCÍM ÉS A GARANCIÁK MEGISMERÉSÉNEK MÓDJA]**.
+A támogatási e-mailek kezelése a Gmail (Google) szolgáltatáson keresztül történik. A Google a levelek kézbesítését és tárolását biztosítja; a feladó levelezőszolgáltatója szintén kezelhet adatokat. A szolgáltatások során nemzetközi adattovábbításra is sor kerülhet. Az EGT-ben a lakossági Gmail szolgáltatója a Google Ireland Limited. A Google saját adatvédelmi feltételei szerint jár el, és a lakossági Gmail esetében nem a fejlesztő szerződéses adatfeldolgozójaként működik. A Google a [nemzetközi adattovábbítási keretrendszerekről szóló tájékoztatójában](https://policies.google.com/privacy/frameworks) ismerteti az alkalmazott továbbítási mechanizmusokat, köztük – ahol alkalmazható – az EU–USA adatvédelmi keretrendszert, valamint egyéb garanciáit. A Google adatkezeléséről és az érintetti jogokról további információ az [adatvédelmi tájékoztatójában](https://policies.google.com/privacy) található.
 
-A támogatási leveleket és mellékleteket a probléma lezárása után **90 napon belül** tervezzük törölni, kivéve, ha jogi kötelezettség vagy jogi igény előterjesztése, érvényesítése vagy védelme miatt hosszabb tárolás szükséges. Ezt a javasolt megőrzési időt a fejlesztőnek jóvá kell hagynia, és a gyakorlatban be kell tartania, a postafiókból és a kukából történő törlést is figyelembe véve, a szolgáltató saját megőrzési szabályainak fenntartásával. A fejlesztő korlátozza a postafiókhoz való hozzáférést, és érvényes jogalap nélkül nem teszi nyilvánossá a beküldött személyes adatokat.
+A támogatási leveleket és mellékleteket a probléma lezárása után **90 napon belül** töröljük, kivéve, ha jogi kötelezettség vagy jogi igény előterjesztése, érvényesítése vagy védelme miatt hosszabb tárolás szükséges. A törlés a postafiókra és a kukára is kiterjed, a szolgáltató saját megőrzési szabályainak fenntartásával. A fejlesztő korlátozza a postafiókhoz való hozzáférést, és érvényes jogalap nélkül nem teszi nyilvánossá a beküldött személyes adatokat.
 
 ### 6. Az érintettek jogai
 
